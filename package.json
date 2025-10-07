@@ -10,6 +10,7 @@
     "build": "expo export -p web"
   },
   "dependencies": {
+    "@emailjs/browser": "^4.4.1",
     "@expo-google-fonts/rajdhani": "^0.4.1",
     "expo": "~54.0.12",
     "expo-app-loading": "^2.1.1",

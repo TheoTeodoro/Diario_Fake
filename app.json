@@ -1,29 +1,34 @@
 {
   "expo": {
-    "name": "diario_fake",
-    "slug": "diario_fake",
+    "name": "Diário Eletrônico - Secretaria de Educação de Rondônia",
+    "slug": "diario-eletronico-seduc-ro",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
-    "newArchEnabled": true,
+    "icon": "./assets/favicon.png",
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./assets/splash.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#dfdfdf"
+    },
+    "androidStatusBar": {
+      "backgroundColor": "#dfdfdf",
+      "barStyle": "dark-content"
     },
     "ios": {
       "supportsTablet": true
     },
-    "android": {
-      "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
-      },
-      "edgeToEdgeEnabled": true
-    },
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    
+    "plugins": [
+      "expo-font"
+    ],
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "name": "Diário Eletrônico - SEDUC RO"
     }
   }
 }
